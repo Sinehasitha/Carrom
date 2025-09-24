@@ -1,2 +1,0 @@
-# Carrom
-Carrom game 
